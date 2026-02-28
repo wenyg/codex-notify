@@ -1,0 +1,21 @@
+state_dir = "~/.codex-notify"
+
+[mail]
+enabled = true
+from_name = "Codex Notify"
+from_address = "sender-account@gmail.com"
+to_address = "phone-inbox@example.com"
+username = "sender-account@gmail.com"
+password_env = "CODEX_NOTIFY_GMAIL_APP_PASSWORD"
+smtp_host = "smtp.gmail.com"
+smtp_port = 587
+imap_host = "imap.gmail.com"
+imap_port = 993
+inbox = "INBOX"
+authorized_senders = ["phone-inbox@example.com"]
+poll_interval = "20s"
+
+[session]
+idle_threshold = "4s"
+excerpt_lines = 12
+title_prefix = "Codex"
